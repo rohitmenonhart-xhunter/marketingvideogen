@@ -1,21 +1,15 @@
-# Faceless Video Generator 
-
----
-> ## 🎬 Special Offer from FacelessVideos.app!
-> 
-> ### Create Professional Faceless Videos with AI - In One Click!
->
-> ✨ **One-stop automated video creation platform:**
-> - 🤖 Generate complete faceless videos from just text input
-> - 🎨 Choose between Flux Schnell and Flux Dev AI models
-> - 🎁 **Limited Time**: New users get 1000 FREE credits!
->
-> [🚀 Start Creating Now →](https://facelessvideos.app/)
----
+# HeyGen-Powered Marketing Video Generator 🎬
 
 ## Project Overview
 
-Faceless Video Generator is a comprehensive multimedia content creation tool that streamlines the process of story generation, image generation, and video production. Users can generate various types of stories, create corresponding images, and compile these images and subtitles into a video.
+**HeyGen-Powered Marketing Video Generator** is an advanced AI-driven video creation tool that generates professional marketing videos using **HeyGen's avatar technology**. This system creates engaging vertical videos (9:16) perfect for social media platforms like TikTok, YouTube Shorts, and Instagram Reels.
+
+### 🚀 **NEW: HeyGen Integration**
+- **Professional AI Avatars**: High-quality avatar videos with natural movements
+- **Built-in Audio**: No separate audio generation needed - HeyGen handles everything
+- **15-Second Scenes**: Perfect for social media content
+- **Vertical Format**: Optimized 9:16 aspect ratio
+- **No Stock Footage Dependency**: Pure avatar-driven content
 
 ## Demo
 
@@ -23,21 +17,32 @@ Faceless Video Generator is a comprehensive multimedia content creation tool tha
 
 ## Key Features
 
-- **Story Generation**: Create complete stories based on user-specified story types, including Scary, Mystery, Bedtime, Interesting History, Urban Legends, Motivational, Fun Facts, Long Form Jokes, Life Pro Tips, Philosophy, Love, and Custom Topics.
-- **Image Generation**: Produce images based on story scenes using AI image generation models.
-- **Video Production**: Combine generated images and subtitles into a video with selectable voice options.
-- **Multiple Story Types**: Support for various story types, each with tailored generation processes.
-- **Character Generation**: For applicable story types, the system generates detailed character descriptions.
-- **Customizable Image Styles**: Users can choose from different image styles like photorealistic, cinematic, anime, comic-book, and pixar-art.
-- **Voice Selection**: Multiple voice options for audio generation.
+### 🎭 **HeyGen Avatar Integration**
+- **1287+ Professional Avatars**: Access to HeyGen's extensive avatar library
+- **1906+ Voice Options**: Multiple languages and styles available
+- **Built-in Audio Generation**: No separate TTS needed
+- **Automatic Lip-Sync**: Perfect synchronization between speech and mouth movements
+- **High-Quality Output**: Professional-grade avatar videos
+
+### 📱 **Marketing Campaign Videos**
+- **Website Analysis**: Automatically scrapes and analyzes product websites
+- **Theme-Based Scripts**: Generates marketing scripts based on your chosen theme
+- **Product Showcases**: Integrates product media and overlay images
+- **Social Media Ready**: Vertical format optimized for TikTok, Instagram, YouTube Shorts
+
+### 🎬 **Story-Based Videos**
+- **Multiple Story Types**: Scary, Mystery, Motivational, Fun Facts, Philosophy, and more
+- **Character Generation**: Detailed character descriptions for narrative videos
+- **Custom Themes**: User-defined themes for personalized content
+- **Dynamic Transitions**: Zoom effects and smooth scene transitions
 
 ## Installation
 
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/SmartClipAI/faceless-video-generator.git
-   cd faceless-video-generator
+   git clone https://github.com/rohitmenonhart-xhunter/marketingvideogen.git
+   cd marketingvideogen
    ```
 
 2. Create and activate a virtual environment:
@@ -59,22 +64,30 @@ Faceless Video Generator is a comprehensive multimedia content creation tool tha
    ```
 
 4. Configure environment variables:
-   Create a `.env` file in the project root directory with the following content:
+   Copy the template and configure your API keys:
 
-   ```plaintext
-   # Required: OpenAI API configuration for story generation
-   OPENAI_BASE_URL=your_openai_base_url
-   OPENAI_API_KEY=your_openai_api_key
-   
-   # Required: Replicate API token for default image generation
-   REPLICATE_API_TOKEN=your_replicate_api_token
-   
-   # Optional: FAL API key if you want to use FAL for image generation
-   # To use FAL, you'll need to modify src/main.py
-   FAL_KEY=your_fal_api_key
+   ```bash
+   cp .env.template .env
    ```
 
-   Note: The system uses Replicate for image generation by default. If you prefer to use FAL's image generation service, you can modify `src/main.py` accordingly.
+   Edit the `.env` file with your API keys:
+
+   ```plaintext
+   # Required: HeyGen API key for avatar video generation
+   HEYGEN_API_KEY=your_heygen_api_key_here
+   
+   # Required: OpenAI API key for story generation
+   OPENAI_API_KEY=your_openai_api_key_here
+   OPENAI_BASE_URL=https://api.openai.com/v1
+   
+   # Required: ElevenLabs API key for fallback audio (if needed)
+   ELEVENLABS_API_KEY=your_elevenlabs_api_key_here
+   
+   # Required: Pexels API key for fallback stock footage (if needed)
+   PEXELS_API_KEY=your_pexels_api_key_here
+   ```
+
+   **Note**: The primary video generation now uses **HeyGen API** which includes built-in audio. Other APIs are used for fallback scenarios only.
 
 ## Usage
 
