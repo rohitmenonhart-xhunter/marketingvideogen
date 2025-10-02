@@ -1,0 +1,16 @@
+# OpenAI Configuration
+OPENAI_API_KEY=your_openai_api_key_here
+OPENAI_BASE_URL=https://api.openai.com/v1
+
+# ElevenLabs Configuration
+ELEVENLABS_API_KEY=sk_6a8aeab3572806536712514d1fd781c08aeb01400d438138
+
+# Default ElevenLabs Voice ID
+ELEVENLABS_VOICE_ID=SAz9YHcvj6GT2YYXdXww
+
+# Pexels API Configuration
+PEXELS_API_KEY=2vkPfANNUKOSzNPdjsq9R144xy44McahcAq8yhb16YzsgoW1YG7Nd1Qb
+
+# Optional: Other API configurations
+# REPLICATE_API_TOKEN=your_replicate_token_here
+# FAL_KEY=your_fal_key_here 
